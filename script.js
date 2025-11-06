@@ -375,7 +375,7 @@ async function muatDropdown(kategori = "kategori1") {
 
   if (donaturBelumDiinput.length === 0) {
     // Semua donatur sudah diinput
-    const option = new Option("🎉 Semua donatur sudah diinput", "");
+    const option = new Option("🎉 Semua data sudah diinput", "");
     option.disabled = true;
     select.appendChild(option);
 
@@ -383,7 +383,7 @@ async function muatDropdown(kategori = "kategori1") {
     cachedElements.btnTambah.querySelector("#btnText").textContent = "Selesai";
     cachedElements.pemasukan.disabled = true;
 
-    showNotification("✅ Semua donatur sudah diinput");
+    showNotification("✅ Semua data sudah diinput");
   } else {
     // Tambahkan donatur yang belum diinput
     const fragment = document.createDocumentFragment();
@@ -409,7 +409,7 @@ async function muatDropdown(kategori = "kategori1") {
     const sudahDiinput = totalDonatur - donaturBelumDiinput.length;
     if (sudahDiinput > 0) {
       showNotification(
-        `📝 ${sudahDiinput} donatur sudah diinput, ${donaturBelumDiinput.length} tersisa`
+        `📝 ${sudahDiinput} data sudah diinput, ${donaturBelumDiinput.length} tersisa`
       );
     }
   }
